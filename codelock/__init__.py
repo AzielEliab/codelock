@@ -10,7 +10,14 @@ Forks are welcome and always allowed.
 
 from __future__ import annotations
 
-from codelock.gate import ACK_PHRASE, AcknowledgmentError, Gate, GateClosedError
+from codelock.gate import (
+    ACK_PHRASE,
+    AcknowledgmentError,
+    Gate,
+    GateClosedError,
+    IdentityError,
+    check_identity,
+)
 from codelock.render import styles_for
 from codelock.session import CodeLockSession
 from codelock.tokenize import tokenize, tokenize_kinds
@@ -23,6 +30,8 @@ __all__ = [
     "CodeLockSession",
     "Gate",
     "GateClosedError",
+    "IdentityError",
+    "check_identity",
     "styles_for",
     "tokenize",
     "tokenize_kinds",

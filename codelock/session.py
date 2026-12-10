@@ -51,7 +51,11 @@ class CodeLockSession:
         return self.gate.gate_open
 
     def open_gate(self, acknowledgment: str) -> None:
-        """Open the gate. Requires the exact phrase in ``ACK_PHRASE``."""
+        """Record consent. Requires the exact phrase in ``ACK_PHRASE``.
+
+        The phrase is consent for CodeLock Mode. It does not authenticate
+        the caller and does not authorize a privileged action.
+        """
         self.gate.open(acknowledgment)
 
     def close_gate(self) -> None:
